@@ -1,0 +1,208 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Facility and Equipment Cards */
+.facility-card, .equipment-card {
+    margin-bottom: 20px;
+}
+
+/* Calendar Styles */
+.calendar {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.calendar-header {
+    background-color: #343a40;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+}
+
+.calendar-day-header {
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.calendar-day {
+    padding: 10px;
+    border: 1px solid #dee2e6;
+    min-height: 60px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.calendar-day:hover {
+    background-color: #f8f9fa;
+}
+
+.calendar-day.active {
+    background-color: #e9ecef;
+}
+
+.calendar-day.today {
+    background-color: #cfe2ff;
+}
+
+.calendar-day.other-month {
+    color: #adb5bd;
+}
+
+.calendar-day.available {
+    background-color: #d1e7dd;
+}
+
+.calendar-day.booked {
+    background-color: #f8d7da;
+}
+
+.calendar-day.partially-booked {
+    background-color: #fff3cd;
+}
+
+/* Time Slot Styles */
+.time-slot {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.time-slot.available {
+    background-color: #d1e7dd;
+    border: 1px solid #badbcc;
+}
+
+.time-slot.booked {
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    cursor: not-allowed;
+}
+
+.time-slot.selected {
+    background-color: #cfe2ff;
+    border: 1px solid #b6d4fe;
+}
+
+/* Chat Styles */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 70%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.message.sent {
+    align-self: flex-end;
+    background-color: #cfe2ff;
+    border: 1px solid #b6d4fe;
+}
+
+.message.received {
+    align-self: flex-start;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+}
+
+.message-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.message-text {
+    word-wrap: break-word;
+}
+
+.message-time {
+    font-size: 0.75rem;
+    color: #6c757d;
+    align-self: flex-end;
+    margin-top: 5px;
+}
+
+/* Form Styles */
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Booking Status Badges */
+.badge-pending {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-approved {
+    background-color: #198754;
+    color: #fff;
+}
+
+.badge-rejected {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.badge-cancelled {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .calendar-days {
+        font-size: 0.8rem;
+    }
+    
+    .calendar-day {
+        padding: 5px;
+        min-height: 40px;
+    }
+    
+    .message {
+        max-width: 85%;
+    }
+} 
